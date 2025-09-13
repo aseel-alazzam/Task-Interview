@@ -1,0 +1,18 @@
+<div class="background">
+  <div class="circle">
+    <div class="bar-container">
+      <div class="bar" *ngFor="let i of [].constructor(barCount); let idx = index"
+           [style.transform]="'rotate(' + (idx * (360 / barCount)) + 'deg) translateY(calc(-1 * var(--inner-radius)))'">
+      </div>
+    </div>
+
+    <div class="login-form">
+      <h2>Login</h2>
+      <input type="email" placeholder="Email" />
+      <input type="password" placeholder="Password" />
+      <a class="forgot" href="#">Forgot your password?</a>
+      <button>Login</button>
+      <a class="signup" href="#">Signup</a>
+    </div>
+  </div>
+</div>

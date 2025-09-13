@@ -1,0 +1,12 @@
+/* Global styles (CSS) */
+
+/* Ensure flag icons display properly */
+.fi {
+  display: inline-block;
+  width: 20px;
+  height: 15px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
